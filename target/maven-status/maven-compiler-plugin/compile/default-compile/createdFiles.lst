@@ -1,0 +1,17 @@
+com\streaming\platform\repository\VideoRepository.class
+com\streaming\platform\exception\FileStorageException.class
+com\streaming\platform\entity\Video.class
+com\streaming\platform\dto\VideoResponse.class
+com\streaming\platform\exception\GlobalExceptionHandler.class
+com\streaming\platform\exception\ApiError$ApiErrorBuilder.class
+com\streaming\platform\StreamingPlatformApplication.class
+com\streaming\platform\service\impl\VideoServiceImpl.class
+com\streaming\platform\dto\VideoResponse$VideoResponseBuilder.class
+com\streaming\platform\controller\VideoController.class
+com\streaming\platform\exception\InvalidVideoFileException.class
+com\streaming\platform\mapper\VideoMapper.class
+com\streaming\platform\service\VideoService.class
+com\streaming\platform\exception\ApiError.class
+com\streaming\platform\entity\Video$VideoBuilder.class
+com\streaming\platform\dto\VideoUploadRequest$VideoUploadRequestBuilder.class
+com\streaming\platform\dto\VideoUploadRequest.class
